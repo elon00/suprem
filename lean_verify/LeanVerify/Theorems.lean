@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms suprem_reentrancy_blocked
+#print axioms suprem_underpaid_rejected
+#print axioms suprem_zero_owner_rejected
+#print axioms suprem_mint_preserves_cap
+#print axioms suprem_mint_conserves_supply_diff
+end LeanVerify
